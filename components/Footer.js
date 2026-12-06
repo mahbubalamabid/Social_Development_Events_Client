@@ -3,7 +3,7 @@ import { HandHeart, Mail, MapPin, Phone } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-base-300 bg-base-200 text-base-content">
+    <footer className="border-t border-base-300 bg-base-200 text-base-content dark:border-slate-800 dark:bg-[#060a12]">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-12 sm:px-6 md:grid-cols-3 lg:px-8">
         <div className="space-y-3">
           <Link
@@ -72,15 +72,15 @@ export default function Footer() {
           </h2>
           <ul className="space-y-2 text-sm text-base-content/80">
             <li className="flex items-center gap-2">
-              <MapPin className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+              <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
               <span>Mirpur 10, Dhaka, Bangladesh</span>
             </li>
             <li className="flex items-center gap-2">
-              <Mail className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+              <Mail className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
               <span>support@socialserve.org</span>
             </li>
             <li className="flex items-center gap-2">
-              <Phone className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
               <span>+880 1700-000000</span>
             </li>
           </ul>
@@ -91,7 +91,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Follow SocialServe on X"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600 dark:border-slate-700 dark:bg-[#111827] dark:hover:border-emerald-400 dark:hover:text-emerald-400"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -108,7 +108,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Follow SocialServe on Facebook"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600 dark:border-slate-700 dark:bg-[#111827] dark:hover:border-emerald-400 dark:hover:text-emerald-400"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -125,7 +125,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="SocialServe on GitHub"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-base-300 bg-base-100 text-base-content transition-colors hover:border-emerald-600 hover:text-emerald-600 dark:border-slate-700 dark:bg-[#111827] dark:hover:border-emerald-400 dark:hover:text-emerald-400"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -144,7 +144,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-base-300 bg-base-300/40 px-4 py-4 text-center text-xs text-base-content/70">
+      <div className="border-t border-base-300 bg-base-300/40 px-4 py-4 text-center text-xs text-base-content/70 dark:border-slate-800 dark:bg-[#03060b]">
         <p>&copy; {new Date().getFullYear()} SocialServe. Built for local community impact.</p>
       </div>
     </footer>

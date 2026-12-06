@@ -115,7 +115,7 @@ export default function UpcomingEventsList() {
                 className={`rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${
                   isActive
                     ? "border-emerald-600 bg-emerald-600 text-white"
-                    : "border-base-300 bg-base-100 text-base-content/80 hover:border-emerald-600 hover:text-emerald-700"
+                    : "border-base-300 bg-base-100 text-base-content/80 hover:border-emerald-600 hover:text-emerald-700 dark:border-slate-700 dark:bg-[#111827] dark:hover:border-emerald-400 dark:hover:text-emerald-300"
                 }`}
               >
                 {type}
@@ -183,7 +183,7 @@ export default function UpcomingEventsList() {
               <button
                 type="button"
                 onClick={handleResetFilters}
-                className="btn btn-outline btn-sm border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white"
+                className="btn btn-outline btn-sm border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white dark:border-emerald-400 dark:text-emerald-300 dark:hover:bg-emerald-600 dark:hover:text-white"
               >
                 Reset Filters
               </button>

@@ -62,11 +62,11 @@ export default function Home() {
     <div>
       <section
         aria-labelledby="banner-heading"
-        className="border-b border-base-300 bg-gradient-to-br from-emerald-50 via-base-100 to-teal-50"
+        className="border-b border-base-300 bg-gradient-to-br from-emerald-50 via-base-100 to-teal-50 dark:border-slate-800 dark:from-[#06231d] dark:via-[#090e17] dark:to-[#0a192f]"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-20">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800 dark:bg-emerald-900/70 dark:text-emerald-200">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Community-Driven Social Impact
             </span>
@@ -90,7 +90,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/create-event"
-                className="btn btn-outline border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white"
+                className="btn btn-outline border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white dark:border-emerald-400 dark:text-emerald-300 dark:hover:bg-emerald-600 dark:hover:text-white"
               >
                 Create an Event
               </Link>
@@ -98,28 +98,28 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <article className="flex h-full flex-col justify-between rounded-2xl border border-emerald-200 bg-base-100 p-5 shadow-sm">
-              <span className="w-fit rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
+            <article className="flex h-full flex-col justify-between rounded-2xl border border-emerald-200 bg-base-100 p-5 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]">
+              <span className="w-fit rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-200">
                 Donation
               </span>
               <h2 className="mt-3 text-lg font-bold text-base-content">
                 Winter Clothes Distribution
               </h2>
               <p className="mt-2 flex items-center gap-1.5 text-sm text-base-content/75">
-                <MapPin className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+                <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
                 <span>Mirpur 10, Dhaka</span>
               </p>
             </article>
 
-            <article className="flex h-full flex-col justify-between rounded-2xl border border-emerald-200 bg-base-100 p-5 shadow-sm">
-              <span className="w-fit rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
+            <article className="flex h-full flex-col justify-between rounded-2xl border border-emerald-200 bg-base-100 p-5 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]">
+              <span className="w-fit rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-200">
                 Relief
               </span>
               <h2 className="mt-3 text-lg font-bold text-base-content">
                 Blanket Distribution for the Needy
               </h2>
               <p className="mt-2 flex items-center gap-1.5 text-sm text-base-content/75">
-                <MapPin className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+                <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
                 <span>Mohammadpur, Dhaka</span>
               </p>
             </article>
@@ -149,9 +149,9 @@ export default function Home() {
             return (
               <article
                 key={feature.title}
-                className="flex h-full flex-col rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm"
+                className="flex h-full flex-col rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-300">
                   <Icon className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <h3 className="mt-4 text-lg font-bold text-base-content">
@@ -189,7 +189,7 @@ export default function Home() {
           {GALLERY_ITEMS.map((item) => (
             <article
               key={item.src}
-              className="flex h-full flex-col overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm"
+              className="flex h-full flex-col overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]"
             >
               <img
                 src={item.src}

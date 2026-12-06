@@ -137,7 +137,7 @@ export default function CreateEventForm() {
 
   return (
     <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-      <div className="rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm sm:p-8">
+      <div className="rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm sm:p-8 dark:border-slate-700/80 dark:bg-[#111827]">
         <div className="mb-6">
           <h1
             id="create-event-heading"

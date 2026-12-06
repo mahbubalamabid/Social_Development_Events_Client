@@ -181,14 +181,14 @@ export default function EventDetailsClient({ id }) {
       <div className="mb-6">
         <Link
           href="/upcoming-events"
-          className="inline-flex items-center gap-2 text-sm font-medium text-emerald-700 hover:underline"
+          className="inline-flex items-center gap-2 text-sm font-medium text-emerald-700 hover:underline dark:text-emerald-400"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>Back to Upcoming Events</span>
         </Link>
       </div>
 
-      <article className="overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm">
+      <article className="overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]">
         <img
           src={imageSrc}
           alt={event.title}
@@ -198,7 +198,7 @@ export default function EventDetailsClient({ id }) {
 
         <div className="p-6 sm:p-8">
           <div className="mb-3 flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-200">
               <Tag className="h-3.5 w-3.5" aria-hidden="true" />
               {event.eventType}
             </span>
@@ -208,24 +208,24 @@ export default function EventDetailsClient({ id }) {
             {event.title}
           </h1>
 
-          <div className="mt-5 grid grid-cols-1 gap-3 rounded-xl border border-base-300 bg-base-200/50 p-4 text-sm sm:grid-cols-3">
+          <div className="mt-5 grid grid-cols-1 gap-3 rounded-xl border border-base-300 bg-base-200/50 p-4 text-sm sm:grid-cols-3 dark:border-slate-700 dark:bg-[#0b1220]">
             <p className="flex items-center gap-2 text-base-content/85">
               <Calendar
-                className="h-4 w-4 shrink-0 text-emerald-600"
+                className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
                 aria-hidden="true"
               />
               <span>{event.eventDate}</span>
             </p>
             <p className="flex items-center gap-2 text-base-content/85">
               <MapPin
-                className="h-4 w-4 shrink-0 text-emerald-600"
+                className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
                 aria-hidden="true"
               />
               <span>{event.location}</span>
             </p>
             <p className="flex items-center gap-2 text-base-content/85">
               <Mail
-                className="h-4 w-4 shrink-0 text-emerald-600"
+                className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
                 aria-hidden="true"
               />
               <span className="truncate">{event.creatorEmail}</span>
@@ -246,7 +246,7 @@ export default function EventDetailsClient({ id }) {
               <button
                 type="button"
                 disabled
-                className="btn border-0 bg-emerald-100 text-emerald-800"
+                className="btn border-0 bg-emerald-100 text-emerald-800 dark:bg-emerald-900/70 dark:text-emerald-200"
               >
                 <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                 <span>Already Joined</span>

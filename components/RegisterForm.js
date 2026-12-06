@@ -132,7 +132,7 @@ export default function RegisterForm() {
 
   return (
     <section className="mx-auto max-w-md px-4 py-12 sm:px-6">
-      <div className="rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm sm:p-8">
+      <div className="rounded-2xl border border-base-300 bg-base-100 p-6 shadow-sm sm:p-8 dark:border-slate-700/80 dark:bg-[#111827]">
         <h1
           id="register-heading"
           className="text-2xl font-bold tracking-tight text-base-content"
@@ -329,7 +329,7 @@ export default function RegisterForm() {
           Already have an account?{" "}
           <Link
             href="/login"
-            className="font-semibold text-emerald-600 hover:underline"
+            className="font-semibold text-emerald-600 hover:underline dark:text-emerald-400"
           >
             Login
           </Link>

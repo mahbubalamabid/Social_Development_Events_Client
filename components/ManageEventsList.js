@@ -335,7 +335,7 @@ export default function ManageEventsList() {
             return (
               <article
                 key={eventItem._id}
-                className="flex h-full flex-col overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm"
+                className="flex h-full flex-col overflow-hidden rounded-2xl border border-base-300 bg-base-100 shadow-sm dark:border-slate-700/80 dark:bg-[#111827]"
               >
                 <img
                   src={imgSrc}
@@ -351,7 +351,7 @@ export default function ManageEventsList() {
 
                 <div className="flex flex-1 flex-col p-5">
                   <div className="mb-2 flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 dark:bg-emerald-900/60 dark:text-emerald-200">
                       <Tag className="h-3 w-3" aria-hidden="true" />
                       {eventItem.eventType}
                     </span>
@@ -364,14 +364,14 @@ export default function ManageEventsList() {
                   <div className="mt-3 space-y-1.5 text-sm text-base-content/75">
                     <p className="flex items-center gap-2">
                       <MapPin
-                        className="h-4 w-4 shrink-0 text-emerald-600"
+                        className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
                         aria-hidden="true"
                       />
                       <span>{eventItem.location}</span>
                     </p>
                     <p className="flex items-center gap-2">
                       <Calendar
-                        className="h-4 w-4 shrink-0 text-emerald-600"
+                        className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
                         aria-hidden="true"
                       />
                       <span>{eventItem.eventDate}</span>
@@ -406,7 +406,7 @@ export default function ManageEventsList() {
       <dialog
         ref={updateDialogRef}
         aria-labelledby="update-dialog-title"
-        className="m-auto w-[min(92vw,40rem)] rounded-2xl border border-base-300 bg-base-100 p-6 text-base-content shadow-xl"
+        className="m-auto w-[min(92vw,40rem)] rounded-2xl border border-base-300 bg-base-100 p-6 text-base-content shadow-xl dark:border-slate-700 dark:bg-[#111827]"
       >
         <div className="mb-4 flex items-center justify-between gap-4">
           <h1
@@ -465,7 +465,7 @@ export default function ManageEventsList() {
       <dialog
         ref={deleteDialogRef}
         aria-labelledby="delete-dialog-title"
-        className="m-auto w-[min(92vw,28rem)] rounded-2xl border border-base-300 bg-base-100 p-6 text-base-content shadow-xl"
+        className="m-auto w-[min(92vw,28rem)] rounded-2xl border border-base-300 bg-base-100 p-6 text-base-content shadow-xl dark:border-slate-700 dark:bg-[#111827]"
       >
         <h1
           id="delete-dialog-title"

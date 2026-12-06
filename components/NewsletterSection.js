@@ -12,7 +12,7 @@ export default function NewsletterSection() {
       aria-labelledby="newsletter-heading"
       className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8"
     >
-      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-8 sm:p-12">
+      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-8 sm:p-12 dark:border-emerald-800/60 dark:bg-gradient-to-br dark:from-[#07221c] dark:to-[#0f172a]">
         <div className="mx-auto max-w-2xl text-center">
           <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-600 text-white">
             <Mail className="h-6 w-6" aria-hidden="true" />

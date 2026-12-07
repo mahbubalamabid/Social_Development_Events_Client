@@ -6,8 +6,7 @@ import { PlusCircle, Search } from "lucide-react";
 import { EVENT_TYPES } from "../lib/eventValidation";
 import EventCard from "./EventCard";
 
-const SERVER_URL =
-  process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+import { SERVER_URL } from "../lib/serverUrl";
 
 const CATEGORY_TABS = ["All", ...EVENT_TYPES];
 

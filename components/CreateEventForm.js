@@ -12,8 +12,7 @@ import {
 } from "../lib/eventValidation";
 import EventFormFields from "./EventFormFields";
 
-const SERVER_URL =
-  process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+import { SERVER_URL } from "../lib/serverUrl";
 
 const INITIAL_VALUES = {
   title: "",

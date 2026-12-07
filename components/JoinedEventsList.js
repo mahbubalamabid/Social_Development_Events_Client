@@ -6,8 +6,7 @@ import { CalendarCheck } from "lucide-react";
 import { authClient, useSession } from "../lib/auth-client";
 import EventCard from "./EventCard";
 
-const SERVER_URL =
-  process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+import { SERVER_URL } from "../lib/serverUrl";
 
 export default function JoinedEventsList() {
   const { data: session } = useSession();

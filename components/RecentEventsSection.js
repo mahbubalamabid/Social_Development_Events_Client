@@ -5,8 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import EventCard from "./EventCard";
 
-const SERVER_URL =
-  process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+import { SERVER_URL } from "../lib/serverUrl";
 
 export default function RecentEventsSection() {
   const [events, setEvents] = useState([]);

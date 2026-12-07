@@ -15,8 +15,7 @@ import {
 } from "lucide-react";
 import { authClient, useSession } from "../lib/auth-client";
 
-const SERVER_URL =
-  process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+import { SERVER_URL } from "../lib/serverUrl";
 
 export default function EventDetailsClient({ id }) {
   const router = useRouter();
